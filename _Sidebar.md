@@ -1,5 +1,3 @@
-What is this?
-***
-# Benefit Corporations
-## Incorporation Filing
-# Co-operatives
+**Benefit Corporations**
+Incorporation Filing
+**Co-operatives**
