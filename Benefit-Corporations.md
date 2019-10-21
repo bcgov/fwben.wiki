@@ -1,0 +1,1 @@
+All requirements for BCorp entity types.
